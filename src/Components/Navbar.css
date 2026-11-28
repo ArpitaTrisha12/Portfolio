@@ -1,0 +1,95 @@
+.logo {
+    width: 80px;
+    height: 50px;
+    border: 3px solid #d72b98;
+    border-radius: 50px;
+    object-fit: cover;
+}
+.navbar { 
+    display: flex; 
+    align-items: center; 
+    justify-content: space-between; 
+    margin: 20px 170px; 
+}  
+.nav-menu { 
+    display: flex; 
+    align-items: center; 
+    list-style: none; 
+    gap: 80px; 
+    font-size: 20px; 
+} 
+
+.nav-connect { 
+    padding: 20px 80px; 
+    border-radius: 50px; 
+    background: linear-gradient(267deg, #DA7C25 0.36%, #B923E1 102.06%); 
+    font-size: 22px; 
+    cursor: pointer; 
+    transition: 0.5s; 
+    white-space: nowrap; 
+} 
+
+.nav-connect:hover { 
+    transform: scale(1.05); 
+} 
+.nav-menu li { 
+    cursor: pointer; 
+    transition: 0.3s; 
+} 
+.nav-menu li:hover { 
+    transform: scale(1.2); 
+    color: #B923E1; 
+} 
+@media (max-width: 1024px) { 
+.navbar { 
+        margin: 20px 50px; 
+    } 
+    .nav-menu { 
+        gap: 25px; 
+        font-size: 16px; 
+    } 
+.nav-connect { 
+        padding: 13px 25px; 
+        font-size: 16px; 
+    } 
+  .logo { 
+        width: 80px;
+        height: 50px;
+    } 
+} 
+@media (max-width: 768px) { 
+ .navbar { 
+        margin: 20px 25px; 
+    } 
+ .nav-menu { 
+        gap: 12px; 
+        font-size: 12px; 
+    } 
+ .nav-connect { 
+        padding: 10px 15px; 
+        font-size: 12px; 
+    } 
+ .logo { 
+        width: 80px;
+        height: 50px;
+    } 
+} 
+ @media (max-width: 480px) { 
+ .navbar { 
+        margin: 15px 10px; 
+        gap: 5px; 
+    } 
+ .logo { 
+        width: 80px;
+        height: 50px;
+        border-width: 2px;
+    } 
+ .nav-menu { 
+        gap: 6px; 
+        font-size: 9px; 
+    } 
+ .nav-connect { 
+        padding: 8px 10px; 
+        font-size: 9px; 
+    } 
+}

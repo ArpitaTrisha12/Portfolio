@@ -1,0 +1,141 @@
+.hero{
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    gap: 35px;
+}
+.hero img{
+    margin-top: 150px;
+    width: 180px;
+    height: 180px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+.hero h1{
+    text-align: center;
+    width: 70%;
+    font-size: 90px;
+    font-weight: 600;
+}
+.hero h1 span{
+    background: linear-gradient(270deg,#DF8908 10%,#B415FF 100%);
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+.hero p{
+    width: 50%;
+    text-align: center;
+    font-size: 24px;
+    line-height: 40px;
+}
+.hero-action{
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    font-size: 24px;
+    font-weight: 500;
+    margin-bottom: 50px;
+}
+.hero-connect{
+    padding: 25px 45px;
+    border-radius: 50px;
+    background: linear-gradient(264deg,#DF8908 -5.09%,#B415FF 106.28%);
+    color: white;
+    cursor: pointer;
+}
+.hero-CV{
+    padding: 25px 45px;
+    border-radius: 50px;
+    border: 2px solid #e8a9cf;
+    background: linear-gradient(135deg,#fff8fc,#ffe8f4);
+    color: #222222;
+    cursor: pointer;
+}
+.hero-connect:hover{
+    border: 2px solid  #d72b98;
+}
+.hero-CV:hover{
+    border-color: #d72b98;
+    background: linear-gradient(135deg,#ffe0f0,#f5d9f8);
+    color: #222222;
+}
+.hero-action a{
+    text-decoration: none;
+}
+@media (max-width: 1024px){
+    .hero img{
+        margin-top: 100px;
+        width: 160px;
+        height: 160px;
+    }
+    .hero h1{
+        width: 85%;
+        font-size: 65px;
+    }
+    .hero p{
+        width: 70%;
+        font-size: 20px;
+        line-height: 32px;
+    }
+    .hero-action{
+        font-size: 20px;
+    }
+    .hero-connect,
+    .hero-CV{
+        padding: 20px 35px;
+    }
+}
+@media (max-width: 768px){
+    .hero{
+        gap: 25px;
+    }
+    .hero img{
+        margin-top: 80px;
+        width: 140px;
+        height: 140px;
+    }
+    .hero h1{
+        width: 90%;
+        font-size: 45px;
+    }
+    .hero p{
+        width: 85%;
+        font-size: 17px;
+        line-height: 28px;
+    }
+    .hero-action{
+        gap: 15px;
+        font-size: 17px;
+        margin-bottom: 30px;
+    }
+    .hero-connect,
+    .hero-CV{
+        padding: 15px 25px;
+    }
+}
+@media (max-width: 480px){
+    .hero img{
+        margin-top: 60px;
+        width: 120px;
+        height: 120px;
+    }
+    .hero h1{
+        width: 95%;
+        font-size: 35px;
+    }
+    .hero p{
+        width: 90%;
+        font-size: 15px;
+        line-height: 24px;
+    }
+    .hero-action{
+        flex-direction: column;
+        gap: 15px;
+        font-size: 16px;
+    }
+    .hero-connect,
+    .hero-CV{
+        padding: 14px 30px;
+    }
+}
